@@ -1,5 +1,5 @@
 {
-  "cleanUrls": true,
+  "cleanUrls": false,
   "trailingSlash": false,
   "redirects": [
     { "source": "/index.html", "destination": "https://ridhiiastrologyy.com/", "permanent": true },
