@@ -1,4 +1,9 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/index.html", "destination": "https://ridhiiastrologyy.com/", "permanent": true },
+    { "source": "/(.*)\\.html", "destination": "https://ridhiiastrologyy.com/$1", "permanent": true },
+    { "source": "/(.*)", "destination": "https://ridhiiastrologyy.com/$1", "permanent": true }
+  ]
 }
